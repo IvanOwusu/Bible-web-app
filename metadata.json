@@ -1,0 +1,8 @@
+{
+  "name": "The Hosanna Bible study App",
+  "description": "An advanced, research-grade Bible study platform combining AI-powered analysis, original language tools, and logical argument mapping.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
